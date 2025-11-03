@@ -16,7 +16,7 @@ El sistema realiza pings periódicos, actualiza métricas visuales en tiempo rea
 - 🕒 **Actualización continua** sin reiniciar el dashboard  
 
 ---
-##🧠 Funcionamiento
+## 🧠 Funcionamiento
 
 El sistema realiza un ping cada segundo a los hosts definidos en la lista hosts.
 
