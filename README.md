@@ -16,3 +16,12 @@ El sistema realiza pings periódicos, actualiza métricas visuales en tiempo rea
 - 🕒 **Actualización continua** sin reiniciar el dashboard  
 
 ---
+🧠 Funcionamiento
+
+El sistema realiza un ping cada segundo a los hosts definidos en la lista hosts.
+
+Los resultados se almacenan en un DataFrame de pandas y se actualizan en pantalla en tiempo real.
+
+Cada 10 segundos se guarda automáticamente un nuevo estado en el CSV temporal.
+
+Al detener la ejecución (Ctrl+C o cerrar Streamlit), se guarda el archivo final en formato
